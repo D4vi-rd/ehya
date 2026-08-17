@@ -3,3 +3,19 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+:root {
+    /* fonte */
+    --ff: "DM Sans", sans-sjerif;
+    /* cores */
+    --gray: #90A3B4;
+    --blue: #034D82;
+    --cyan: #04AADD;
+    --white: #fff;
+    --gradient: linear-gradient(
+        90deg,
+        #328BCB,
+        #005490
+    );
+
+}
