@@ -1,0 +1,23 @@
+.hashtag  {
+
+    .text-hash {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 76px;
+
+        h2 {
+            font-size: 36px;
+            color: var(--blue);
+        }
+
+        p {
+            color: var(--gray);
+            font-size: 1rem;
+            line-height: 2rem;
+            text-align: center;
+        }
+    }
+}
