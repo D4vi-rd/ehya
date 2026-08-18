@@ -22,6 +22,7 @@
 body {
     font-family: var(--ff);
     min-height: 100vh;
+    background: #E5E5E5;
 }
 
 .container {
