@@ -1,5 +1,5 @@
 .redes {
-    margin-top: 8rem;
+    margin-block: 8rem 12rem;
     display: flex;
     justify-content: space-around;
     align-items: center;
