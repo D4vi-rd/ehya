@@ -1,7 +1,6 @@
 header {
-   
     padding-top: 3rem;
-    
+    margin-bottom: 10.6rem;
 
     nav {
         display: flex;
@@ -16,28 +15,39 @@ header {
         list-style: none;
 
         a {
+            display: inline-block;
             text-decoration: none;
             color: var(--white);
             font-size: 1rem;
             font-weight: 500;
-            transition: transform 250ms;
+            transition: transform .25s ease;
 
             &:hover {
-                transform: scale(1.06);
-                color: black;
+                transform: translateY(-3px);
+                color: #e1dcdc;
             }
         }
 
         .butao {
 
             button {
-                border: none;
                 padding: 8px 25px;
                 border-radius: 3px;
                 background: var(--gradient);
                 color: var(--white);
                 font-weight: 500;
+                font-size: 1rem;
                 text-transform: capitalize;
+                border: 1px solid var(--white);
+                transition: 
+                    transform .25s ease,
+                    background-color .25s ease,
+                    box-shadow .25s ease;
+
+                &:hover {
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+                    transform: translateY(-3px);
+                }
             }
         }
     }
