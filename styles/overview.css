@@ -42,8 +42,8 @@
                 color: var(--cyan);
 
                 &:hover {
-                    background-color: var(--cyan);
-                    color: var(--white);
+                    background-color: var(--white);
+                   color: var(--cyan);
                     border: 2px solid var(--white);
                     transform: scale(1.03);
                 }
@@ -74,7 +74,7 @@
             object-fit: cover;
             width: 738px;
             max-height: 712px;
-            overflow: hidden;
+           
 
             right: -75px;
         }
