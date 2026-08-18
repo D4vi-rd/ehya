@@ -31,4 +31,6 @@ body {
 
 .bg-hero {
     background: var(--cyan);
+    height: 1000px;
+   
 }

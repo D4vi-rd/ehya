@@ -1,6 +1,6 @@
 header {
     padding-top: 3rem;
-    margin-bottom: 10.6rem;
+    margin-bottom: 9.6rem;
 
     nav {
         display: flex;
@@ -32,13 +32,13 @@ header {
 
             button {
                 padding: 8px 25px;
-                border-radius: 3px;
+                border-radius: 6px;
                 background: var(--gradient);
                 color: var(--white);
                 font-weight: 500;
                 font-size: 1rem;
                 text-transform: capitalize;
-                border: 1px solid var(--white);
+                border: 2px solid var(--white);
                 transition: 
                     transform .25s ease,
                     background-color .25s ease,
