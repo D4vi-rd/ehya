@@ -1,0 +1,46 @@
+.desktop {
+    margin-block: 8rem;
+    display: flex;
+    align-items: center;
+
+    .text-desk {
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 5rem;
+        h3 {
+            font-size: 36px;
+            padding-bottom: 23px;
+            color: var(--blue);
+        }
+
+        p {
+            font-size: 1rem;
+            color: var(--gray);
+            line-height: 32px;
+           
+        }
+
+        & div:nth-child(3) {
+            padding-top: 20px;
+        }
+
+        .check {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-block: 10px;
+
+            img {
+                width: 16px;
+                height: auto;
+                display: block
+            }
+
+            p {
+                margin: 0;
+                font-size: 1rem;
+                line-height: 1;
+            }
+        }
+    }
+}
