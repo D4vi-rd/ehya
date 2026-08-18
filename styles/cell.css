@@ -1,0 +1,56 @@
+.cell {
+    display: flex;
+    gap: 102px;
+    align-items: center;
+    position: relative;
+
+    .tell {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+
+        .celular {
+            position: absolute;
+            z-index: 1;
+        }
+
+        .curva {
+            position: relative;
+            z-index: 0;
+            top: 90px;
+            height: 650px;
+        }
+    }
+
+    .text-cel {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 80px;
+
+        h3 {
+            font-size: 36px;
+            padding-bottom: 24px;
+            color: var(--blue);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 26px;
+            color: var(--gray);
+            padding-bottom: 36px;
+        }
+
+        .link-cel {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            
+            gap: 8px;
+            span {
+                color: var(--cyan);
+                font-size: 1rem;
+                font-weight: 600;
+            }
+        }
+    }
+}
