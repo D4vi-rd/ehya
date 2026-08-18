@@ -1,6 +1,7 @@
 .overview {
     display: flex;
     position: relative;
+    
 
     .help {
         /* flex: 1; */
@@ -66,7 +67,16 @@
     .over {
         /* flex: 1; */
         img {
-           width: 400px;
+            position: absolute;
+            z-index: 2;
+            
+            height: auto;
+            object-fit: cover;
+            width: 738px;
+            max-height: 712px;
+            overflow: hidden;
+
+            right: -75px;
         }
     }
 }

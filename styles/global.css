@@ -27,10 +27,11 @@ body {
 .container {
     width: min(90%, 1200px);
     margin: 0 auto;
+    z-index: 1;
 }
 
 .bg-hero {
     background: var(--cyan);
-    height: 1000px;
+    height: 747px;
    
 }
