@@ -1,0 +1,43 @@
+.grow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(
+        90deg,
+        #24CEED,
+        #09BDDD
+    );
+    height: 360px;
+    border-radius: 12px;
+
+    .grow-pri {
+        padding: 65px 72px;
+
+        h2 {
+            font-size: 36px;
+            line-height: 44px;
+            color: var(--white);
+            padding-bottom: 20px;
+        }
+
+        p {
+            font-size: 14px;
+            color: var(--white);
+            padding-bottom: 10px;
+        }
+    }
+
+    .grow-botton {
+        padding-inline: 91px;
+        
+        button {
+            border: none;
+            padding: 18px 32px;
+            border-radius: 12px;
+            color: var(--cyan);
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+    }
+}
