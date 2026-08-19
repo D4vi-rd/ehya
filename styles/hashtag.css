@@ -1,4 +1,5 @@
 .hashtag  {
+   
     margin-bottom: 246px;
 
     .text-hash {
@@ -24,6 +25,7 @@
 
     .box-flex {
         display: flex;
+        justify-content: space-between;
         align-items: center;
         gap: 1rem;
 
