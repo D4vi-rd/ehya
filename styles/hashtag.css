@@ -1,4 +1,5 @@
 .hashtag  {
+    margin-bottom: 246px;
 
     .text-hash {
         display: flex;
@@ -18,6 +19,32 @@
             font-size: 1rem;
             line-height: 2rem;
             text-align: center;
+        }
+    }
+
+    .box-flex {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        .box {
+            background-color: var(--white);
+            width: 259px;
+            height: 300px;
+            padding: 28px;
+            border-radius: 12px;
+
+            h3 {
+                color: var(--blue);
+                font-size: 20px;
+                padding-block: 1rem;
+            }
+
+            p {
+                font-size: 1rem;
+                color: var(--gray);
+                line-height: 24px;
+            }
         }
     }
 }
