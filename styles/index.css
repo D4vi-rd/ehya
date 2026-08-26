@@ -1,4 +1,4 @@
-@import url(/styles/global.css);
+/* @import url(/styles/global.css);
 @import url(/styles/header.css);
 @import url(/styles/overview.css);
 @import url(/styles/redes.css);
@@ -7,4 +7,15 @@
 @import url(/styles/hashtag.css);
 @import url(/styles/power.css);
 @import url(/styles/grow.css);
-@import url(/styles/footer.css);
+@import url(styles/footer.css); */
+
+@import url(global.css);
+@import url(header.css);
+@import url(overview.css);
+@import url(redes.css);
+@import url(cell.css);
+@import url(desktop.css);
+@import url(hashtag.css);
+@import url(power.css);
+@import url(grow.css);
+@import url(footer.css);
